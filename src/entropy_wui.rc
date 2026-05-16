@@ -1,0 +1,9 @@
+#include "Resource.h"
+
+#ifdef _WIN32
+#include "windows.h"
+
+TXT_DARK_THEME JSONS "..\\wui-1.3.260327\\examples\\simple\\res\\dark.json"
+TXT_LIGHT_THEME JSONS "..\\wui-1.3.260327\\examples\\simple\\res\\light.json"
+TXT_LOCALE_EN JSONS "..\\wui-1.3.260327\\examples\\simple\\res\\en_locale.json"
+#endif

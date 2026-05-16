@@ -1,0 +1,13 @@
+.vs/
+__pycache__/
+*.py[cod]
+*.pyd
+build/
+build-wui*/
+.eggs/
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+entropy-results.csv
+src/RC*
